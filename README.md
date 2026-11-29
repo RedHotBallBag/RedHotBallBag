@@ -1,4 +1,4 @@
-# Hi, I'm RedHotBallBag 👋
+# Hi, I'm Superfurry 👋
 
 I build **PlayStation homebrew**, **Android apps**, and pretty much anything else I can take apart and put back together.
 
