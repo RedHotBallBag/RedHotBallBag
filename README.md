@@ -13,7 +13,26 @@
 
 ## 🎮 My PS5 projects
 
-Both are native homebrew for jailbroken PS5, written in C with Vulkan, and both are in beta.
+All native homebrew for jailbroken PS5, written in C with Vulkan.
+
+<h3 align="center">🫧 New: <a href="https://github.com/RedHotBallBag/suds-and-sorcery">Suds &amp; Sorcery</a></h3>
+
+<p align="center">
+  <a href="https://github.com/RedHotBallBag/suds-and-sorcery"><img src="https://raw.githubusercontent.com/RedHotBallBag/suds-and-sorcery/main/sce_sys/icon0.png" width="150" alt="Suds and Sorcery icon"></a>
+</p>
+
+<p align="center">
+  My second game for the PS5. Trap monsters in bubbles, pop them, and win back the Soapstone, on your own or with a
+  friend. I've learnt a lot more making it, and I'm still learning every day.
+</p>
+
+<p align="center">
+  <a href="https://github.com/RedHotBallBag/suds-and-sorcery/releases/latest"><img alt="Latest Suds and Sorcery release" src="https://img.shields.io/github/v/release/RedHotBallBag/suds-and-sorcery?label=download&color=7c3aed"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RedHotBallBag/suds-and-sorcery"><img src="https://raw.githubusercontent.com/RedHotBallBag/suds-and-sorcery/main/docs/screenshots/title.png" width="80%" alt="Suds and Sorcery: title screen"></a>
+</p>
 
 <table>
 <tr>
@@ -84,7 +103,8 @@ and the sort of game that makes you want to rage quit, then have one more go.
 
 ## 🌱 Currently
 
-- Looking after **Furry5ZX**, fresh out as its first beta
+- Just released **Suds & Sorcery**
+- Looking after **Furry5ZX**
 - Building more of **Lantern Miner**
 - Learning more Dart and advanced Python
 
